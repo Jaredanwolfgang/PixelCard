@@ -1,0 +1,41 @@
+.belfast .thu-content { padding: 30.2cqh 5.5cqw 8cqh; }
+.belfast .thu-content > h1:first-child { font-size: 2.92cqw; }
+.belfast .section-label, .belfast .paper-source {
+  position: absolute;
+  left: 5.5%;
+  margin: 0;
+  font-size: 1.32cqw;
+}
+.belfast .section-label { top: 25.3%; color: #660874; }
+.belfast .paper-source { bottom: 3.2%; color: #625f64; font-size: 1.12cqw; }
+.belfast .folio { position: absolute; right: 5.5%; bottom: 3.2%; font-size: 1.12cqw; }
+.belfast .exhibit { display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); gap: 3.5cqw; align-items: center; }
+.belfast .exhibit img { width: 100%; max-height: 45cqh; object-fit: contain; }
+.belfast .exhibit h2, .belfast .pair h2 { margin: 0 0 1.2cqh; }
+.belfast .exhibit p, .belfast .pair p { margin: 0 0 2.8cqh; }
+.belfast .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 5cqw; margin-top: 4cqh; }
+.belfast .takeaway { position: absolute; bottom: 11.5%; left: 5.5%; right: 5%; color: #660874; }
+.belfast .qualifier { position: absolute; left: 5.5%; bottom: 7.4%; font-size: 1.36cqw; }
+.belfast .thu-content table { width: 100%; margin: 2.1cqh 0; }
+.belfast .thu-content th { color: #fff; background: #660874; text-align: left; }
+.belfast .thu-content td, .belfast .thu-content th { padding: 0.34em 0.65em; }
+.belfast .thu-content tbody tr:nth-child(even) { background: #f5f1f5; }
+.belfast .conditions { margin-top: 2.4cqh; font-size: 1.7cqw; }
+.belfast .chart-intro { margin: 0 0 0.8cqh; }
+.belfast-cover .thu-content { padding-top: 64.5cqh; }
+.belfast-cover .thu-content > h1:first-child { top: 30%; height: 11%; }
+.belfast-cover .cover-takeaway { position: absolute; left: 5%; right: 5%; top: 43%; color: white; font-size: 2.85cqw; }
+.belfast-cover .authors { font-size: 1.72cqw; color: #3d3d3d; }
+.belfast-cover .talk-outline { font-size: 1.55cqw; }
+.belfast-cover .course { font-size: 1.24cqw; color: #625f64; }
+
+.belfast .ursa-protocol { grid-template-columns: 0.85fr 1.35fr; }
+.belfast .ursa-protocol img { max-height: 48cqh; }
+
+.course-cover .thu-content > h1:first-child { top: 27.5%; height: 13%; }
+.course-cover .paper-subtitles { position: absolute; top: 41%; left: 6%; right: 6%; color: white; }
+.course-cover .paper-subtitles h2 { color: inherit; font-size: 2.15cqw; line-height: 1.5; margin: 0; font-weight: 500; }
+.course-cover .team { margin: 4cqh 0 1.4cqh; font-size: 1.55cqw; }
+.course-cover .members { margin: 0; color: #38313a; font-size: 2.35cqw; }
+.belfast .ref-list p { margin: 0 0 2cqh; font-size: 1.68cqw; line-height: 1.38; }
+.belfast .ref-list strong { color: #660874; }

@@ -1,6 +1,19 @@
 // Add a catalog entry after compiling a deck into public/slides/<slug>/.
 export const slideDecks = [
   {
+    slug: "belfast",
+    preview: ["Belfast", "Ursa"],
+    title: "大数据系统基础（B）论文分享",
+    description: "从共享日志的推测交付，到 Kafka 消息进入湖仓，比较全局排序、分区内顺序和数据可见时机。",
+    date: "2026-12-07",
+    pages: 21,
+    duration: "约 20 分钟",
+    version: "大数据系统基础论文分享",
+    topics: ["OSDI 2025", "PVLDB 2025", "共享日志", "湖仓"],
+    article: "/slide/belfast/20",
+    readingLabel: "两篇论文与参考资料 →",
+  },
+  {
     slug: "lingsheng-collaboration",
     preview: ["Torch", "Agent"],
     title: "LingSheng × PyTorch：协作框架与知识库",

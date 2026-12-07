@@ -1,0 +1,177 @@
+/* Geometry uses the slide container so a different canvasWidth scales the type as well. */
+.slidev-layout.thu-page {
+  --thu-purple: #660874;
+  --thu-gray: #969fa7;
+  position: relative;
+  container-type: size;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  color: #3d3d3d;
+  font-family: "Gill Sans MT", "Gill Sans", "STZhongsong", "华文中宋",
+    "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+}
+
+.thu-art, .thu-content {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.thu-art { fill: var(--thu-purple); pointer-events: none; }
+.thu-gray { fill: var(--thu-gray); }
+
+.thu-page .thu-content {
+  box-sizing: border-box;
+  padding: 32.5cqh 5.52cqw 7.8cqh;
+  font-size: 1.875cqw;
+  line-height: 1.45;
+}
+
+.thu-content h1, .thu-content h2, .thu-content h3 {
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.24;
+  letter-spacing: normal;
+}
+
+.thu-content > h1:first-child {
+  position: absolute;
+  display: block;
+  align-content: center;
+  inset: 6.35% 13% auto 5.52%;
+  height: 14.8%;
+  color: white;
+  font-size: 2.917cqw;
+  overflow-wrap: break-word;
+}
+
+.thu-content h2 { font-size: 2.29cqw; color: var(--thu-purple); }
+.thu-content h3 { font-size: 1.98cqw; color: var(--thu-purple); }
+.thu-content p, .thu-content ul, .thu-content ol { margin: 0 0 0.4em; line-height: inherit; }
+.thu-content li { margin: 0 0 0.32em 1.35em; padding-left: 0; line-height: inherit; }
+.thu-content li > p { margin: 0; }
+.thu-content li::marker { color: var(--thu-purple); }
+.thu-content ul { list-style: square; }
+.thu-content ol { list-style: decimal; }
+.thu-content li ul, .thu-content li ol { font-size: 0.9em; margin-top: 0.25em; }
+.thu-content a { color: #007698; }
+.thu-content a:visited { color: #43064c; }
+.thu-content table { width: auto; max-width: 100%; border-collapse: collapse; }
+.thu-content :is(th, td) { padding: 0.38em 1.2em; border-bottom: 1px solid #c8cdd1; }
+.thu-content th { color: var(--thu-purple); }
+
+.thu-cover .thu-content {
+  padding: 64.1cqh 5.5cqw 4cqh;
+  text-align: center;
+  font-size: 2.083cqw;
+  color: var(--thu-purple);
+}
+.thu-cover .thu-content > h1:first-child {
+  inset: 28% 5.7% auto;
+  height: 28.6%;
+  font-size: 3.75cqw;
+}
+
+.thu-agenda .thu-content {
+  padding: 7cqh 5.5cqw 7cqh 46.2cqw;
+  align-content: center;
+  font-size: 3.333cqw;
+}
+.thu-agenda .thu-content > h1:first-child {
+  inset: 28.65% auto auto 6.02%;
+  width: 21.06%;
+  height: 42.72%;
+  text-align: center;
+  font-size: 3.75cqw;
+}
+
+.thu-section .thu-content {
+  padding-top: 66.9cqh;
+  color: var(--thu-purple);
+}
+.thu-section .thu-content > h1:first-child {
+  inset: auto 5.52% 34.45%;
+  height: auto;
+  color: var(--thu-purple);
+  font-size: 3.75cqw;
+}
+
+.thu-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3cqw;
+}
+.thu-comparison .thu-columns { padding-top: 3.6cqh; }
+.thu-comparison .thu-columns h2 { margin: 0 0 3.1cqh 2.5cqw; }
+
+.thu-blank .thu-content, .thu-content-caption .thu-content {
+  padding: 9.4cqh 4.4cqw;
+}
+.thu-blank .thu-content > h1:first-child {
+  position: static;
+  height: auto;
+  margin-bottom: 0.5em;
+  color: var(--thu-purple);
+}
+
+.thu-content-caption .thu-content > h1:first-child, .thu-content-caption .thu-caption {
+  position: absolute;
+  top: 76.75%;
+  height: 10.05%;
+  align-content: center;
+  color: white;
+}
+.thu-content-caption .thu-content > h1:first-child {
+  left: 5.52%;
+  right: 55.75%;
+  font-size: 2.5cqw;
+}
+.thu-content-caption .thu-caption {
+  left: 47.84%;
+  right: 15%;
+  font-size: 1.667cqw;
+  text-align: right;
+}
+.thu-caption p { margin: 0; }
+
+.thu-picture-caption .thu-content {
+  padding-top: 77.3cqh;
+  font-size: 1.25cqw;
+}
+.thu-picture-caption .thu-content > h1:first-child {
+  inset: auto 5.52% 24%;
+  height: auto;
+  color: var(--thu-purple);
+  font-size: 2.5cqw;
+}
+.thu-picture {
+  position: absolute;
+  inset: 8.75% 3.67% auto;
+  height: 51.88%;
+  display: grid;
+  place-items: center;
+}
+.thu-picture p { display: contents; }
+.thu-picture img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+
+.thu-vertical-text .thu-content, .thu-vertical-title .thu-content {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+.thu-vertical-text .thu-content { padding-top: 34.7cqh; }
+.thu-vertical-text .thu-content > h1:first-child { writing-mode: horizontal-tb; }
+.thu-vertical-title .thu-content { padding: 10.5cqh 29.6cqw 14.6cqh 7.1cqw; }
+.thu-vertical-title .thu-content > h1:first-child {
+  inset: 10.5% auto auto 74.5%;
+  height: 74%;
+  align-content: end;
+}
+.thu-vertical-text .thu-content li, .thu-vertical-title .thu-content li {
+  margin: 0;
+  margin-inline-start: 1.35em;
+  margin-block-end: 0.32em;
+}

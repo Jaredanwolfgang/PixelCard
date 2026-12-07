@@ -1,5 +1,11 @@
 # Slidev 汇报
 
+## Belfast 与 Ursa 双论文分享
+
+[主稿](./decks/belfast/slides.md) 第 1 页为课程分享封面，第 2–10 页为 Belfast 正文，通过 `src` 追加 [Ursa 讲稿](./decks/belfast/ursa.md) 第 11–19 页及两页参考资料（第 20–21 页）。每篇约 10 分钟。第 12 页引入订单场景，第 13 页跟随同一笔订单讲 Kafka 写入、续读和入湖，第 14 页讲跨区复制与写入延迟的取舍，第 15 页用相同的列布局讲 Ursa 写入，第 16 页并排演示两条数据路径。各页附讲者备注。新增一页时，以单独一行 `---` 分隔页面。图片放在 [public/belfast/](./decks/belfast/public/belfast/)，在主稿中用 `![图注](/belfast/文件名.png)` 引用。单份汇报的排版改 [style.css](./decks/belfast/style.css)，柱状图的绘制方式改 [BelfastBars.vue](./decks/belfast/components/BelfastBars.vue)。
+
+在仓库根目录运行 `npm --prefix slides run dev:belfast` 可实时预览（本机 3036 端口）。编辑完成后，`npm --prefix slides run build:belfast` 生成 `public/slides/belfast/`，供博客的 `/slide/belfast` 使用。增减页数后，同步更新[汇报目录](../src/lib/slides.ts)里 Belfast 的 `pages`。
+
 ## LingSheng × PyTorch 协作框架
 
 - 主稿：`lingsheng-collaboration.md`；独立主题：`public/lingsheng-collaboration/lingsheng-theme.css`。

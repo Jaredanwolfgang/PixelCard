@@ -1,0 +1,14 @@
+{
+  "name": "slidev-theme-tsinghua-white",
+  "version": "1.0.0",
+  "private": true,
+  "license": "CC-BY-NC-SA-4.0",
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "aspectRatio": "16/9",
+      "canvasWidth": 1280,
+      "fonts": { "webfonts": [] }
+    }
+  }
+}
