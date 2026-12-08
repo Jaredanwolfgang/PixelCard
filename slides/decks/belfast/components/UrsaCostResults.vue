@@ -24,13 +24,13 @@ const systems = [
         </div>
       </div>
       <div class="scale"><span v-for="n in [0,10,20,30,40]" :key="n">{{ n }} 美元</span></div>
-      <p>横轴是美元。先比整条的长度，再比同色段。两种 Kafka 的跨区费都是 6 美元，换成分层存储后，紫色存储段从 28.27 降到 4.94 美元。</p>
+      <p>Ursa 总计 2.71 美元，较磁盘 Kafka（35.31）省 92.3%，较分层 Kafka（11.98）省 77.4%。</p>
     </div>
     <div v-else>
       <table><thead><tr><th>费用（美元）</th><th v-for="s in systems" :key="s.name">{{ s.name }}</th></tr></thead>
       <tbody><tr v-for="(item,i) in items" :key="item.label"><td>{{ item.label }}</td><td v-for="s in systems" :key="s.name">{{ s.costs[i].toFixed(2) }}</td></tr>
       <tr><th>合计</th><th v-for="s in systems" :key="s.name">{{ s.total.toFixed(2) }}</th></tr></tbody></table>
-      <p>横读同一项费用。三列计算费都是 1.04 美元，节省主要来自存储与跨区传输。按总额复算，Ursa 分别省 92.3% 和 77.4%。</p>
+      <p>三者计算费均为 1.04 美元；Ursa 用 0.40 美元 S3 请求费，省去了跨区传输（6 美元）与重复存储。</p>
     </div>
   </section>
 </template>

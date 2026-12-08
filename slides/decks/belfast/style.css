@@ -46,3 +46,54 @@
 .belfast .bf-reading .exhibit { align-items: center; }
 .belfast .bf-reading .exhibit img { max-height: 38cqh; }
 .belfast .bf-reading h2 { font-size: 2.1cqw; }
+
+.paper-divider .thu-content { padding: 0; }
+.paper-divider .paper-kicker {
+  position: absolute;
+  top: 23%;
+  left: 5.52%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9cqw;
+  margin: 0;
+  font-size: 1.65cqw;
+  font-weight: 600;
+  color: #660874;
+  letter-spacing: 0.04em;
+}
+.paper-divider .paper-kicker::before {
+  content: '';
+  display: inline-block;
+  width: 2.4cqw;
+  height: 0.28cqh;
+  background: #660874;
+}
+.paper-divider .thu-content > h1:first-child {
+  inset: 31% 6% auto 5.52%;
+  height: auto;
+  color: #660874;
+  font-size: 3.65cqw;
+  line-height: 1.24;
+}
+.paper-divider .paper-en {
+  position: absolute;
+  top: 44.5%;
+  left: 5.52%;
+  right: 8%;
+  margin: 0;
+  font-size: 1.55cqw;
+  color: #625f64;
+}
+.paper-divider .paper-thesis {
+  position: absolute;
+  top: 75%;
+  left: 5.52%;
+  right: 15%;
+  height: 18.3%;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  color: #fff;
+  font-size: 2.02cqw;
+  line-height: 1.38;
+}

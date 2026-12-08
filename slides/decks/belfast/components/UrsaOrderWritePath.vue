@@ -6,12 +6,12 @@ const steps = ['同区接收', '存入 WAL', '分配 offset', '回复成功', '�
 const current = computed(() => Math.min(props.step, steps.length - 1))
 const prefix = useId().replace(/[^a-z0-9-]/gi, '')
 const captions = [
-  '支付服务仍用 Kafka 协议把订单 42 写入分区 0。同区的 Ursa broker 接收请求，把这笔支付和其他消息攒成一批。',
-  'Broker 攒批写入对象存储的预写日志（WAL），省去 broker 之间跨区复制正文的流量。批里先到的订单要多等一会儿。',
-  'Oxia 是各 broker 共用的元数据服务。WAL 写稳后，broker 通过 Oxia 事务给整批消息分配连续 offset，并登记文件地址。订单 42 得到位置 100。',
-  'Oxia 提交后，Broker 1 回复写入成功。如果它随后宕机，接替的 broker 可查 Oxia 找到位置 100，再从 WAL 读出订单 42。',
-  '后台压实服务从 WAL 读出订单，按分区整理成列式 Parquet 文件。即使文件已写好，财务查旧的表快照仍看不到它。',
-  '压实服务把 Parquet 登记到湖仓表。新快照提交后，财务才能用 SQL 查到订单；流索引更新后，位置 100 也指向同一份文件。',
+  '沿用 Kafka 协议写入分区 0，由同区 Ursa broker 就近接收并攒批。',
+  '整批写入对象存储 WAL，由存储负责冗余，省去 broker 间跨区复制（代价是等待成批）。',
+  'WAL 落盘后，通过共享元数据服务 Oxia 事务分配连续 offset（100）并登记文件地址。',
+  'Oxia 提交后回复成功；若 Broker 1 宕机，健康节点可查 Oxia 直接从 WAL 接手读取。',
+  '后台压实服务将 WAL 整理为列式 Parquet；此时新快照未提交，财务尚不可见。',
+  'Parquet 登记入新表快照后，SQL 立即可查；流索引同步切换，offset 100 共用该文件。',
 ]
 const zones = ['A', 'B', 'C']
 const headers = [

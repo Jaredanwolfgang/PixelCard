@@ -20,6 +20,23 @@ title: 大数据系统基础（B）论文分享
 -->
 
 ---
+layout: section
+class: paper-divider
+---
+
+# Belfast：推测式共享日志与预定排序
+
+<p class="paper-kicker">论文一 · OSDI 2025</p>
+
+<p class="paper-en">Low End-to-End Latency atop a Speculative Shared Log with Fix-Ante Ordering</p>
+
+<p class="paper-thesis">核心问题：分片数据已经持久化，下游计算为何还要干等全局排序？</p>
+
+<!--
+过渡页（约 10 秒）。先看第一篇发表在 OSDI 2025 的 Belfast，它关注的是共享日志里全局排序推迟下游计算的问题。
+-->
+
+---
 layout: default
 class: belfast
 clicks: 2

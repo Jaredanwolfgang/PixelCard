@@ -5,15 +5,15 @@ const props = defineProps<{ step: number }>()
 const scenes = [
   {
     tab: '顾客付款', time: '10:00', warehouse: '维护中，暂时离线', finance: '月底对账',
-    caption: '顾客付了款，仓库系统恰好在维护。先把支付记下来，支付服务就能继续处理下一笔。',
+    caption: '支付服务先将订单 42 记入流水即可继续接单，无需等待维护中的仓库。',
   },
   {
     tab: '仓库发货', time: '10:05', warehouse: '读到订单 42，安排发货', finance: '月底对账',
-    caption: '仓库恢复后，从上次停下的地方接着读。即使付款时仓库离线，这一单也能接上。',
+    caption: '仓库恢复后从上次断点续读，即使短暂离线也不会漏单。',
   },
   {
     tab: '财务对账', time: '月底', warehouse: '订单 42 已发货', finance: '核对整月支付和退款',
-    caption: 'Kafka 和 Ursa 都让各系统按自己的进度读取流水。如果业务能多等一会儿才收到写入确认，能省下多少跨区带宽？',
+    caption: '同一笔支付，仓库要实时续读，财务要月底查账——传统 Kafka 方案如何同时满足两者？',
   },
 ]
 const current = computed(() => Math.min(props.step, scenes.length - 1))

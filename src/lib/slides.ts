@@ -6,11 +6,11 @@ export const slideDecks = [
     title: "大数据系统基础（B）论文分享",
     description: "从共享日志的推测交付，到 Kafka 消息进入湖仓，比较全局排序、分区内顺序和数据可见时机。",
     date: "2026-12-07",
-    pages: 21,
+    pages: 22,
     duration: "约 20 分钟",
     version: "大数据系统基础论文分享",
     topics: ["OSDI 2025", "PVLDB 2025", "共享日志", "湖仓"],
-    article: "/slide/belfast/20",
+    article: "/slide/belfast/21",
     readingLabel: "两篇论文与参考资料 →",
   },
   {

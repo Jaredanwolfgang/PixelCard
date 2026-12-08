@@ -6,12 +6,12 @@ const id = useId().replace(/[^a-z0-9-]/gi, '')
 const steps = ['找到分区', '追加日志', '复制副本', '回复成功', '仓库续读', '搬入湖仓']
 const current = computed(() => Math.min(props.step, steps.length - 1))
 const captions = [
-  '支付主题可以拆成多条顺序流水，每条叫一个分区。订单 42 按键选中分区 0，由 Kafka 服务器 Broker 2 接收。',
-  '分区 0 的主副本把订单 42 追加到日志末尾。这条记录在分区内的位置叫 offset，本例是 100。',
-  '为应对单个可用区故障，A、C 两区各拉取一份日志。B 区每写入 1 MB，光这两条复制链路就要传约 2 MB。',
-  '假设三个副本均在同步集合内，且 acks=all。等同步副本都追上，Broker 2 才向支付服务回复写入成功。',
-  '仓库处理完订单 42，下次读 101。替财务搬数据的连接器有自己的读取进度，仍可从 100 读到同一笔订单。',
-  '连接器（Connector）从 100 读回订单，分批写文件并提交湖仓表。财务现在可以用 SQL 查到订单 42。',
+  '按订单键选中分区 0，请求发往负责该分区的主节点 Broker 2。',
+  'Broker 2 将订单 42 追加至分区日志末尾，分配分区内位置 offset 100。',
+  '为防单区故障，A、C 两区各拉取一份副本：每写 1 MB，跨区复制约 2 MB。',
+  'acks=all 且三副本均在同步集合内，待从副本追上后，才回复写入成功。',
+  '仓库与财务连接器分属不同消费者组，各自维护进度，互不移除日志。',
+  '连接器读回订单、攒批写入湖仓表并提交后，财务才可用 SQL 查到。',
 ]
 const rows = [
   { az: 'A', y: 52, app: '支付服务', role: '跟随副本', target: 'Databricks' },
@@ -71,7 +71,7 @@ const costs = ['跨区传输', '磁盘副本', '计算资源预留', '连接器�
       <UrsaKafkaLog v-if="current === 4" />
     </svg>
     <div class="explanation" aria-live="polite">{{ captions[current] }}</div>
-    <div class="costs"><strong>图 1 的五项成本</strong><span v-for="cost in costs" :key="cost">{{ cost }}</span></div>
+    <div class="costs"><strong>传统链路的五项主要成本</strong><span v-for="cost in costs" :key="cost">{{ cost }}</span></div>
   </section>
 </template>
 
