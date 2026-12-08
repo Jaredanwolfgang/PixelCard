@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 
 type Series = { name: string, values: number[], color: string }
-const props = defineProps<{ labels: string[], series: Series[], max: number, step: number, description: string }>()
+const props = defineProps<{ labels: string[], series: Series[], max: number, step: number, description: string, focusSeries?: number, focusGroups?: number[] }>()
 const origin = 56, top = 30, right = 694, bottom = 293
 const groupWidth = computed(() => (right - origin) / props.labels.length)
 const barWidth = computed(() => groupWidth.value * 0.65 / props.series.length)
@@ -21,7 +21,7 @@ const barX = (i: number, j: number) => center(i) + (j - props.series.length / 2)
     </g>
     <g v-for="(label, i) in labels" :key="label">
       <text :x="center(i)" y="319" text-anchor="middle">{{ label }}</text>
-      <g v-for="(s, j) in series" :key="s.name">
+      <g v-for="(s, j) in series" :key="s.name" class="measure" :class="{ quiet: (focusSeries != null && focusSeries !== j) || (focusGroups && !focusGroups.includes(i)) }">
         <rect :x="barX(i, j)" :width="barWidth" :y="y(s.values[i])" :height="bottom-y(s.values[i])" :fill="s.color" />
         <text :x="barX(i, j) + barWidth / 2" :y="y(s.values[i])-6" text-anchor="middle">{{ s.values[i].toFixed(2) }}×</text>
       </g>
@@ -34,5 +34,8 @@ const barX = (i: number, j: number) => center(i) + (j - props.series.length / 2)
 
 <style scoped>
 .belfast-bars { display: block; width: 100%; }
+.measure { transition: opacity .25s ease; }
+.measure.quiet { opacity: .33; }
+@media(prefers-reduced-motion:reduce){.measure{transition:none}}
 text { font-size: 17px; fill: #3d3d3d; }
 </style>

@@ -39,3 +39,10 @@
 .course-cover .members { margin: 0; color: #38313a; font-size: 2.35cqw; }
 .belfast .ref-list p { margin: 0 0 2cqh; font-size: 1.68cqw; line-height: 1.38; }
 .belfast .ref-list strong { color: #660874; }
+
+.belfast .bf-caption { margin: 1.5cqh 0; padding-left: 1.1cqw; border-left: .32cqw solid #00766f; font-size: 1.95cqw; line-height: 1.45; }
+.belfast .bf-credit { color: #685f6a; font-size: 1.36cqw; margin-top: 1.6cqh; }
+.belfast .bf-reading { margin-top: 1.8cqh; }
+.belfast .bf-reading .exhibit { align-items: center; }
+.belfast .bf-reading .exhibit img { max-height: 38cqh; }
+.belfast .bf-reading h2 { font-size: 2.1cqw; }
