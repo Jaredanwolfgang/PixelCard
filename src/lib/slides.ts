@@ -1,6 +1,19 @@
 // Add a catalog entry after compiling a deck into public/slides/<slug>/.
 export const slideDecks = [
   {
+    slug: "autocompile",
+    preview: ["Graph", "HBM"],
+    title: "AutoCompile · 训练图、并行调度与内存放置",
+    description: "多给 32 MiB 高带宽内存，训练反而变慢了。用灵晟上的 Qwen3.5-0.8B 解释分块、通信和内存分配如何相互影响。",
+    date: "2026-12-23",
+    pages: 12,
+    duration: "约 12 分钟",
+    version: "组会汇报",
+    topics: ["PyTorch", "FSDP", "HBM", "Agent"],
+    article: "/slide/autocompile/3",
+    readingLabel: "查看架构图 →",
+  },
+  {
     slug: "belfast",
     preview: ["Belfast", "Ursa"],
     title: "大数据系统基础（B）论文分享",

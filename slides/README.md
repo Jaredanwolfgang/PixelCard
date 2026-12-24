@@ -73,3 +73,9 @@ npm --prefix slides run build:review
 - 主稿与图片：`slides/dust-lora-html/index.html` 和 `slides/dust-lora-html/figures/`。HTML 包含分步动画及本地资源，保留原有内容与交互。
 - `npm --prefix slides run dev:dust` 在 `http://127.0.0.1:3033/slide/dust-lora/` 本地预览，可用 `PORT` 指定端口。
 - `npm --prefix slides run build:dust` 将 HTML 与资源复制到 `public/slides/dust-lora/`，供原有站点入口使用。旧 Slidev 主稿 `slides/dust-lora.md` 保留作历史参考，构建不再读取它。
+
+## AutoCompile 组会汇报
+
+[主稿](./decks/autocompile/slides.md)沿用清华主题，10 页主讲，2 页附录。第 3 页架构图按编号关联到实验，第 6 页可以切换方案核对各自的 HBM 分配。第 9 页为独立的 Agent 调度盲测。
+
+在仓库根目录执行 `npm --prefix slides run dev:autocompile` 可在 3037 端口预览。执行 `npm --prefix slides run build:autocompile` 生成不含演讲者备注的 `public/slides/autocompile/`，博客入口为 `/slide/autocompile`。

@@ -2,6 +2,8 @@
   "name": "pixelcard-slides",
   "private": true,
   "scripts": {
+    "dev:autocompile": "cd decks/autocompile && slidev slides.md --bind 127.0.0.1 --port 3037",
+    "build:autocompile": "cd decks/autocompile && slidev build slides.md --base /slide/autocompile/ --out ../../../public/slides/autocompile --without-notes",
     "dev:belfast": "cd decks/belfast && slidev slides.md --port 3036",
     "build:belfast": "cd decks/belfast && slidev build slides.md --base /slide/belfast/ --out ../../../public/slides/belfast --without-notes",
     "dev": "slidev diffusion-depth-step.md --bind 127.0.0.1 --port 3031",

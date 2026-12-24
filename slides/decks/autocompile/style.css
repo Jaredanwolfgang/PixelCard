@@ -1,0 +1,56 @@
+/* Same 1280 × 720 master as the other Tsinghua decks. */
+.ac,.ac-cover { --ink:#20354a; --sea:#006f69; --mist:#e4f4f1; --slate:#506276; }
+.ac .thu-content { padding: 32cqh 4.8cqw 8cqh; color:var(--ink); }
+.ac .thu-content > h1:first-child { font-size:2.8cqw; font-weight:600; left:4.8%; }
+.ac .thu-content, .ac-cover .thu-content { font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+.ac-cover .thu-content > h1:first-child { top:28%;height:13%;font:700 5.9cqw/1.1 "Gill Sans",Arial,sans-serif;letter-spacing:-.1cqw; }
+.ac-cover .ac-question { position:absolute;top:45%;left:0;right:0;font-size:2.9cqw;color:white; }
+.ac-cover .thu-content { padding-top:69cqh; }
+.ac-cover .ac-sub { font-size:2.38cqw;font-weight:600;color:var(--ink); }
+.ac-cover .ac-meta { font-size:1.72cqw;color:var(--slate);margin-top:4cqh; }
+.ac .lead,.ac .foot,.ac .result,.ac .page-no { position:absolute;left:4.8%;right:4.8%;margin:0; }
+.ac .lead { top:25.2%;font-size:1.56cqw;line-height:1.5;color:var(--slate); }
+.ac .lead b { margin-right:1.5cqw;color:var(--thu-purple); }
+.ac .foot, .ac .page-no { bottom:3.5%; font-size:1.14cqw;color:var(--slate); }
+.ac .page-no { text-align:right;left:auto;font-variant-numeric:tabular-nums; }
+.ac .result { bottom:11.6%;font-size:1.76cqw;line-height:1.45;font-weight:600;color:var(--sea); }
+.ac .thu-content table { font-size:1.68cqw;width:100%; margin-top:2.1cqh;font-variant-numeric:tabular-nums; }
+.ac .thu-content :is(td,th) { padding:.6em .76em;line-height:1.4;border:none; }
+.ac .thu-content th {background:var(--thu-purple);color:white; }
+.ac .thu-content tr:nth-child(odd) {background:#f4f2f7; }
+.ac .thu-content table:not(.pool) tbody tr:nth-child(2),.ac .pool tr.chosen {background:var(--mist);color:var(--sea);font-weight:700;}
+.ac.large-table .thu-content :is(td,th) { padding:.85em .8em; }
+.ac .lanes { display:grid; gap:3.8cqh;margin-top:4.6cqh;font-size:1.78cqw; }
+.ac .lanes > div {display:grid;grid-template-columns:1fr 1.14fr 1fr .74fr;align-items:center;gap:3.75cqw;color:var(--ink);}
+.ac .lanes :is(span,b,strong){position:relative;display:grid;align-content:center;text-align:center;height:14.6cqh;background:#eef2f6;font-weight:600;}
+.ac .lanes b { background:var(--ink);color:white; }
+.ac .lanes :is(b,span):not(:last-child)::after {content:"→";color:var(--slate);font-size:2.6cqw;position:absolute;right:-3.75cqw;width:3.75cqw;top:50%;transform:translateY(-50%);}
+.ac .lanes strong { background:white;font-size:3.2cqw;line-height:1.22; }
+.ac .lanes small {font-size:1.45cqw; }
+.ac .lanes div+div{color:var(--sea)}
+.ac .lanes div+div b {background:var(--sea)}
+.ac .lanes div+div span{background:var(--mist)}
+.ac .vocab > div { grid-template-columns:.62fr 1fr 1.1fr 1fr; }
+.ac .validation {display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:5.6cqw;margin-top:2cqh;}
+.ac .validation dl,.ac .protocol {display:grid; grid-template-columns:auto 1fr;align-items:center;column-gap:2cqw;row-gap:0;margin:0;}
+.ac .thu-content :is(dd,dt){margin:0;display:flex;align-items:center;min-height:13.3cqh;border-bottom:1px solid #cfdae1;line-height:1.42;}
+.ac dt {color:var(--thu-purple);font-weight:700;}
+.ac dd {font-size:1.7cqw;}
+.ac .repeat {position:relative;background:var(--mist);padding:3.5cqh 2.4cqw;color:var(--sea);}
+.ac .repeat:before{content:"→";position:absolute;left:-4.55cqw;top:calc(50% - 3cqh);font-size:2.9cqw}
+.ac .repeat p{margin:2cqh 0 0;}
+.ac .repeat strong {font-size:2.55cqw;}
+.ac .protocol {column-gap:3.8cqw;margin-top:2cqh;}
+.ac .protocol dt {font-size:2.36cqw;}
+.ac .protocol b {width:22cqw;}
+.ac .protocol span {font-size:1.84cqw;}
+.ac .protocol dd {font-size:1.95cqw;}
+.ac .thu-content strong {color:inherit;}
+.ac .thu-content .result,.ac .thu-content .foot,.ac .thu-content .lead {margin:0}
+.ac .thu-content .result {line-height:1.43}
+.ac .thu-content .lead {line-height:1.45}
+.ac .thu-content .foot {line-height:1.22}
+.ac.architecture .thu-content {padding-top:22.3cqh}
+.ac.architecture .thu-content > h1:first-child {position:absolute;top:8.7%;height:7.2%;color:var(--thu-purple);font-size:2.64cqw;right:4%;}
+.ac.architecture .lead {top:16.8%}
+.ac.architecture .foot {bottom:3.4%}
