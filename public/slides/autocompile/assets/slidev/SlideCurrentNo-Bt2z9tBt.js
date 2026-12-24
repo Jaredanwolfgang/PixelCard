@@ -1,0 +1,1 @@
+import{C as e,L as t,mt as n,v as r,vt as i}from"../modules/unplugin-icons-si7qJgnv.js";import{it as a}from"../index-DE-3tGI8.js";var o=e({__name:`SlideCurrentNo`,setup(e){let{$page:o}=a();return(e,a)=>(t(),r(`span`,null,i(n(o)),1))}});export{o as t};

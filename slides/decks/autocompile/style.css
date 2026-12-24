@@ -54,3 +54,23 @@
 .ac.architecture .thu-content > h1:first-child {position:absolute;top:8.7%;height:7.2%;color:var(--thu-purple);font-size:2.64cqw;right:4%;}
 .ac.architecture .lead {top:16.8%}
 .ac.architecture .foot {bottom:3.4%}
+
+/* Keep the talk's existing master and reserve the bottom band for the finding. */
+.ac.stage2 .thu-content table {font-size:1.6cqw}
+.ac.stage2 .thu-content table:not(.pool) tbody tr:nth-child(2) {background:transparent;color:var(--ink);font-weight:400}
+.ac.stage2:not(.neutral):not(.first) .thu-content table:not(.pool) tbody tr:nth-child(2),
+.ac.stage2.first .thu-content table:not(.pool) tbody tr:first-child {background:var(--mist);color:var(--sea);font-weight:700}
+.ac.stage2 .thu-content .under {font-size:1.64cqw;margin-top:3.1cqh}
+.ac.stage2 .thu-content .result {font-size:1.69cqw}
+.ac.stage2 .thu-content .foot {right:8%}
+.ac.stage2 .protocol dd span {font-size:1.63cqw}
+.ac.stage2 .protocol b {width:20cqw}
+.ac-split {display:grid;grid-template-columns:1fr 1fr;gap:4.2cqw;align-items:center;margin-top:2.2cqh}
+.ac-code {background:var(--ink);color:white;font:1.56cqw/1.9 Menlo,Consolas,monospace;padding:3cqh 1.85cqw;white-space:pre}
+.ac-code em {color:#88e9d4;font-style:normal}
+.ac .thu-content .facts :is(dt,dd) {min-height:0;border:none;display:block}
+.ac .facts dt {font-size:1.97cqw;margin-bottom:.8cqh}
+.ac .facts dd+dt {margin-top:3cqh}
+.ac-ref {display:grid;grid-template-columns:19cqw 1fr;column-gap:2cqw}
+.ac .thu-content .ac-ref :is(dt,dd) {min-height:10.5cqh;font-size:1.53cqw}
+.ac .thu-content .ac-ref a {text-decoration:underline;text-underline-offset:.18em}

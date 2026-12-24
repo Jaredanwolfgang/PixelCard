@@ -76,6 +76,6 @@ npm --prefix slides run build:review
 
 ## AutoCompile 组会汇报
 
-[主稿](./decks/autocompile/slides.md)沿用清华主题，10 页主讲，2 页附录。第 3 页架构图按编号关联到实验，第 6 页可以切换方案核对各自的 HBM 分配。第 9 页为独立的 Agent 调度盲测。
+[主稿](./decks/autocompile/slides.md)沿用清华主题，21 页主讲，3 页附录。第 3 页架构图按编号关联到实验，第 6 页可以切换方案核对各自的 HBM 分配。第 9 页为独立的 Agent 调度盲测。第 10 至 14 页介绍联合盲测、长序列复验和当前依赖，第 15 至 21 页介绍 C++ 训练程序的设计与验收。第 13 页可切换投影大小，第 18 页可逐步检查归约槽的复用条件。
 
 在仓库根目录执行 `npm --prefix slides run dev:autocompile` 可在 3037 端口预览。执行 `npm --prefix slides run build:autocompile` 生成不含演讲者备注的 `public/slides/autocompile/`，博客入口为 `/slide/autocompile`。
